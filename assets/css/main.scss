@@ -41,3 +41,104 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+/* Sidebar: always show contact rows (no Follow button toggle) */
+.author__urls-wrapper {
+  cursor: default;
+}
+
+.author__urls {
+  display: block !important;
+  position: relative !important;
+  right: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  z-index: auto !important;
+}
+
+.author__urls:before,
+.author__urls:after {
+  display: none !important;
+}
+
+/* Global palette override: light sky blue + dark navy */
+:root {
+  --global-bg-color: #f3f9ff;
+  --global-footer-bg-color: #f3f9ff;
+  --global-border-color: #d7e5f6;
+  --global-dark-border-color: #d7e5f6;
+  --global-text-color-light: #4a5d79;
+  --global-toc-bg-color: #f3f9ff;
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #0f1724;
+  --global-footer-bg-color: #0f1724;
+  --global-border-color: #2a3b57;
+  --global-dark-border-color: #2a3b57;
+  --global-text-color-light: #c5d4eb;
+  --global-toc-bg-color: #0f1724;
+}
+
+/* Global section heading palette */
+.page__title,
+.page__content h2 {
+  color: #13263f;
+}
+
+.page__content h2 {
+  border-bottom-color: #d7e5f6;
+}
+
+html[data-theme="dark"] .page__title,
+html[data-theme="dark"] .page__content h2 {
+  color: #dbe8ff;
+}
+
+html[data-theme="dark"] .page__content h2 {
+  border-bottom-color: #2a3b57;
+}
+
+/* Global container sync to avoid white/gray patches */
+body,
+#main,
+#main .page,
+#main .page__inner-wrap,
+.masthead,
+.masthead__inner-wrap,
+.masthead__menu-item,
+.greedy-nav,
+.greedy-nav button,
+.page__footer {
+  background-color: var(--global-bg-color);
+}
+
+.masthead::after {
+  background: var(--global-border-color);
+}
+
+.page__footer {
+  border-top-color: var(--global-border-color);
+}
+
+/* Footer contrast */
+.page__footer,
+.page__footer a,
+.page__footer .fas,
+.page__footer .fab,
+.page__footer .far,
+.page__footer .fal {
+  color: #4a5d79;
+}
+
+html[data-theme="dark"] .page__footer,
+html[data-theme="dark"] .page__footer a,
+html[data-theme="dark"] .page__footer .fas,
+html[data-theme="dark"] .page__footer .fab,
+html[data-theme="dark"] .page__footer .far,
+html[data-theme="dark"] .page__footer .fal {
+  color: #c5d4eb;
+}
